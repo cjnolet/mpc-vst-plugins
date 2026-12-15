@@ -1,0 +1,18 @@
+{
+  "id": "fatstack",
+  "name": "FATSTACK",
+  "author": "Corey Nolet",
+  "repo": "cjnolet/fatstack-mpc",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "Requires MPC OS 3.10.1 or later. Stereo saturation and peak compression with Fatness, Color and Gain controls, oversampling, Auto Gain, dry/wet Mix, output trim and stereo meters.",
+  "style": "distortion",
+  "tags": [
+    "saturation",
+    "compressor",
+    "metering"
+  ],
+  "homepage": "https://github.com/cjnolet/fatstack-mpc",
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/cjnolet/fatstack-mpc/0469c9dccfd9d091b3ef253facfac3f8b35b9f6a/mpc-skin/skin-preview.png"
+}
